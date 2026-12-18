@@ -1,12 +1,12 @@
 {
   "name": "aixbt",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Research crypto intel and narratives.",
   "author": {
     "name": "AIXBT",
     "email": "support@aixbt.tech"
   },
-  "homepage": "https://docs.aixbt.tech/grok-bot",
+  "homepage": "https://aixbt.tech/connect",
   "repository": "https://github.com/aixbt/aixbt-plugin",
   "license": "UNLICENSED",
   "keywords": ["crypto", "market-intelligence", "research", "trends"],

@@ -2,14 +2,14 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "aixbt",
   "displayName": "AIXBT",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Research crypto intel and narratives.",
   "author": {
     "name": "AIXBT",
     "email": "support@aixbt.tech",
     "url": "https://aixbt.tech"
   },
-  "homepage": "https://docs.aixbt.tech/developers/mcp",
+  "homepage": "https://aixbt.tech/connect",
   "repository": "https://github.com/aixbt/aixbt-plugin",
   "license": "UNLICENSED",
   "keywords": ["crypto", "market-intelligence", "research", "trends"],
