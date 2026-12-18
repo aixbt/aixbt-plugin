@@ -2,15 +2,12 @@
 
 Research live crypto narratives, projects, developments, attention context, audience clusters, and published reports with AIXBT.
 
-The plugin bundles the read-only [MCP connector](https://docs.aixbt.tech/developers/mcp)
-and [research skill](https://docs.aixbt.tech/developers/skill).
+The plugin bundles the read-only [MCP connector](https://aixbt.tech/connect)
+and [research skill](skills/research-crypto-market/SKILL.md).
 
 ## Install
 
-- [ChatGPT setup](https://docs.aixbt.tech/chatgpt)
-- [Claude setup](https://docs.aixbt.tech/claude)
-- [Grok Bot setup](https://docs.aixbt.tech/grok-bot)
-- [Hermes Agent setup](https://docs.aixbt.tech/hermes)
+- [Add AIXBT to your AI](https://aixbt.tech/connect)
 
 ### Claude Code
 
@@ -21,7 +18,7 @@ and [research skill](https://docs.aixbt.tech/developers/skill).
    /plugin install aixbt@aixbt
    ```
 
-2. Start a new session and use /mcp to authenticate AIXBT when prompted.
+2. Start a new session. Topics work without signing in; for every other tool, sign in to AIXBT from /mcp with an AIXBT Frontier plan.
 3. Invoke /aixbt:research-crypto-market.
 
 ### Grok Build
@@ -32,7 +29,7 @@ and [research skill](https://docs.aixbt.tech/developers/skill).
    grok plugin install aixbt/aixbt-plugin --trust
    ```
 
-2. Start a new session and authenticate AIXBT from /mcps when prompted.
+2. Start a new session. Topics work without signing in; for every other tool, sign in to AIXBT from /mcps with an AIXBT Frontier plan.
 
 ### Cursor marketplace
 
