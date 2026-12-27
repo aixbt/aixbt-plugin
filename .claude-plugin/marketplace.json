@@ -1,7 +1,7 @@
 {
   "name": "aixbt",
   "metadata": {
-    "description": "Official AIXBT plugin for crypto intel and narratives."
+    "description": "AIXBT attention forecasts and research."
   },
   "owner": {
     "name": "AIXBT",
@@ -11,7 +11,7 @@
     {
       "name": "aixbt",
       "source": "./",
-      "description": "Research crypto intel and narratives."
+      "description": "Forecast crypto attention and world events. Check who’s talking and what changed."
     }
   ]
 }

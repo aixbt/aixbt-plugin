@@ -1,12 +1,12 @@
 interface:
-  display_name: "Research crypto with AIXBT"
-  short_description: "Research live crypto intel and narratives"
-  default_prompt: "Use $research-crypto-market. What’s driving the crypto market today?"
+  display_name: 'Forecast attention with AIXBT'
+  short_description: 'See which crypto stories could hold attention'
+  default_prompt: 'Use $research-crypto-market. Which crypto stories could hold attention, and which communities are discussing them?'
 
 dependencies:
   tools:
-    - type: "mcp"
-      value: "aixbt"
-      description: "AIXBT crypto intelligence"
-      transport: "streamable_http"
-      url: "https://api.aixbt.tech/mcp"
+    - type: 'mcp'
+      value: 'aixbt'
+      description: 'AIXBT attention forecasts and research'
+      transport: 'streamable_http'
+      url: 'https://api.aixbt.tech/mcp'

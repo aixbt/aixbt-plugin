@@ -1,18 +1,18 @@
 {
   "name": "aixbt",
-  "version": "0.4.0",
-  "description": "Research crypto intel and narratives.",
+  "version": "0.5.1",
+  "description": "Forecast crypto attention and world events. Check who’s talking and what changed.",
   "author": {
     "name": "AIXBT",
     "email": "support@aixbt.tech",
     "url": "https://aixbt.tech"
   },
   "homepage": "https://aixbt.tech/connect",
-  "keywords": ["crypto", "market-intelligence", "research", "trends"],
+  "keywords": ["crypto", "attention", "forecasts", "research"],
   "interface": {
     "displayName": "AIXBT",
-    "shortDescription": "Crypto intel and narratives",
-    "longDescription": "Explore current crypto narratives, tracked projects, fresh developments, attention context, audience clusters, and published AIXBT reports.",
+    "shortDescription": "Event and attention forecasts",
+    "longDescription": "See which crypto stories could hold attention or break out, who’s discussing them and what the track record shows. Trace live Intel to its sources and inspect world-event probabilities, changes and deadlines.",
     "developerName": "AIXBT",
     "category": "Finance",
     "capabilities": ["Read"],
@@ -21,9 +21,9 @@
     "privacyPolicyURL": "https://docs.aixbt.tech/legal/privacy-policy",
     "termsOfServiceURL": "https://docs.aixbt.tech/legal/terms-and-conditions",
     "defaultPrompt": [
-      "What’s driving the crypto market today?",
-      "What important crypto intel are being overlooked?",
-      "Which AI-related crypto projects are gaining attention, and why?"
+      "Which crypto stories will people still be talking about in a few hours?",
+      "What could take off next, and who’s talking about it?",
+      "Which world event has the nearest deadline? What could change the odds?"
     ],
     "brandColor": "#7698A0",
     "composerIcon": "./assets/icon.png",
