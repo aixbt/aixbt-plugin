@@ -1,7 +1,7 @@
 interface:
   display_name: 'Forecast attention with AIXBT'
   short_description: 'See which crypto stories could hold attention'
-  default_prompt: 'Use $research-crypto-market. Which crypto stories could hold attention, and which communities are discussing them?'
+  default_prompt: 'Which crypto stories could last?'
 
 dependencies:
   tools:

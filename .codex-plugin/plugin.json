@@ -1,6 +1,6 @@
 {
   "name": "aixbt",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Forecast crypto attention and world events. Check who’s talking and what changed.",
   "author": {
     "name": "AIXBT",
@@ -11,21 +11,22 @@
   "keywords": ["crypto", "attention", "forecasts", "research"],
   "interface": {
     "displayName": "AIXBT",
-    "shortDescription": "Event and attention forecasts",
-    "longDescription": "See which crypto stories could hold attention or break out, who’s discussing them and what the track record shows. Trace live Intel to its sources and inspect world-event probabilities, changes and deadlines.",
+    "shortDescription": "Attention and event forecasts",
+    "longDescription": "See which crypto stories could last or break out and why the odds on world events change.",
     "developerName": "AIXBT",
     "category": "Finance",
     "capabilities": ["Read"],
     "websiteURL": "https://aixbt.tech",
-    "supportURL": "https://docs.aixbt.tech/#access",
+    "supportURL": "https://docs.aixbt.tech/",
     "privacyPolicyURL": "https://docs.aixbt.tech/legal/privacy-policy",
     "termsOfServiceURL": "https://docs.aixbt.tech/legal/terms-and-conditions",
     "defaultPrompt": [
-      "Which crypto stories will people still be talking about in a few hours?",
-      "What could take off next, and who’s talking about it?",
-      "Which world event has the nearest deadline? What could change the odds?"
+      "Which crypto stories could last?",
+      "What could take off next?",
+      "What’s moving the odds on world events?"
     ],
-    "brandColor": "#7698A0",
+    "brandColor": "#6F4ECB",
+    "brandColorDark": "#B07DE3",
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/logo.png"
   },
