@@ -1,7 +1,7 @@
 {
   "name": "aixbt",
-  "version": "0.4.0",
-  "description": "Research crypto intel and narratives.",
+  "version": "0.5.1",
+  "description": "Forecast crypto attention and world events. Check who’s talking and what changed.",
   "author": {
     "name": "AIXBT",
     "email": "support@aixbt.tech"
@@ -9,7 +9,7 @@
   "homepage": "https://aixbt.tech/connect",
   "repository": "https://github.com/aixbt/aixbt-plugin",
   "license": "UNLICENSED",
-  "keywords": ["crypto", "market-intelligence", "research", "trends"],
+  "keywords": ["crypto", "attention", "forecasts", "research"],
   "logo": "assets/logo.png",
   "mcpServers": "./.mcp.json",
   "skills": "./skills/"
