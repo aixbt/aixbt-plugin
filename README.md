@@ -6,14 +6,14 @@ Sustain estimates whether attention will stay above normal in both halves of a s
 
 - Who’s talking about Bitcoin ETF outflows?
 - How often do the leading stories hold attention?
-- What’s moving the odds on world events?
+- What’s driving the crypto market today?
 
 The plugin bundles the read-only [MCP connector](https://aixbt.tech/connect)
 and [research skill](skills/research-crypto-market/SKILL.md).
 
-## World events and live intel
+## Live intel
 
-Follow each change in a world forecast back to the evidence. Check what happened, when AIXBT first detected it and whether a later mention adds new information. Find reports by project and follow the sources behind each finding.
+Check what happened, when AIXBT first detected it and whether a later mention adds new information. Find reports by project and follow the sources behind each finding.
 
 ## Install
 
@@ -21,14 +21,13 @@ Follow each change in a world forecast back to the evidence. Check what happened
 
 ### ChatGPT and Claude
 
-The inline chart compares the same stories across Sustain, Breakout and Clusters. Ask for the leaders on a different measure to get a new ranking. World charts show how the probability changed and why.
+The inline chart compares the same stories across Sustain, Breakout and Clusters. Ask for the leaders on a different measure to get a new ranking.
 
 ### For developers
 
 | Request | Default in ChatGPT and Claude |
 | --- | --- |
 | `get_attention_brief` | A chart of three stories by default. Pass `topicIds` and `view: clusters` to open their community breakdown. |
-| `list_forecasts` and `get_forecast` | Event dates, deadlines and odds. Open one event to see a chart of revisions. |
 | `list_reports` and `get_report` | Dated previews or a report with its sources. |
 | `list_topics` and `get_topic` | Stories, leading communities and linked report titles. |
 
@@ -85,7 +84,7 @@ claude plugin validate .claude-plugin/marketplace.json --strict
 
 ## Boundaries
 
-The connector provides read-only research on crypto attention, developments and world events. It cannot trade, transfer assets, manage wallets, publish posts, change external accounts or give personalized financial advice.
+The connector provides read-only research on crypto attention and developments. It cannot trade, transfer assets, manage wallets, publish posts, change external accounts or give personalized financial advice.
 
 ## Links
 

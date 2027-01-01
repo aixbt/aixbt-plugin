@@ -1,7 +1,7 @@
 {
   "name": "aixbt",
-  "version": "0.5.2",
-  "description": "Forecast crypto attention and world events. Check who’s talking and what changed.",
+  "version": "0.6.0",
+  "description": "Forecast crypto attention. Check who’s talking and what changed.",
   "author": {
     "name": "AIXBT",
     "email": "support@aixbt.tech",
@@ -11,8 +11,8 @@
   "keywords": ["crypto", "attention", "forecasts", "research"],
   "interface": {
     "displayName": "AIXBT",
-    "shortDescription": "Attention and event forecasts",
-    "longDescription": "See which crypto stories could last or break out and why the odds on world events change.",
+    "shortDescription": "Crypto attention forecasts",
+    "longDescription": "See which crypto stories could last or break out, who’s talking about them and what changed.",
     "developerName": "AIXBT",
     "category": "Finance",
     "capabilities": ["Read"],
@@ -23,7 +23,7 @@
     "defaultPrompt": [
       "Which crypto stories could last?",
       "What could take off next?",
-      "What’s moving the odds on world events?"
+      "What’s driving the crypto market today?"
     ],
     "brandColor": "#6F4ECB",
     "brandColorDark": "#B07DE3",

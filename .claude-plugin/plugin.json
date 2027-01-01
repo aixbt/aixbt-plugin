@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "aixbt",
   "displayName": "AIXBT",
-  "version": "0.5.2",
-  "description": "Forecast crypto attention and world events. Check who’s talking and what changed.",
+  "version": "0.6.0",
+  "description": "Forecast crypto attention. Check who’s talking and what changed.",
   "author": {
     "name": "AIXBT",
     "email": "support@aixbt.tech",
