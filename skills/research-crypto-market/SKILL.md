@@ -1,6 +1,6 @@
 ---
 name: research-crypto-market
-description: Use AIXBT for crypto attention, communities, project and token research, live intel, reports, world events and forecast accuracy.
+description: Use AIXBT for crypto attention, communities, project and token research, live intel, reports and forecast accuracy.
 ---
 
 # Research with AIXBT
@@ -16,7 +16,6 @@ When signed out, use only `list_topics` with its default ranking and `get_topic`
 - **What changed?** Search `list_intel` independently of popularity, with a time bound (default 24 hours) and `activity: none`. Honor market cap and chain filters. Read material items with `get_intel`. Separate event time, detection and repetition. Link supporting and conflicting sources. Check gaps against primary sources.
 - **Named asset.** Resolve the exact crypto Project and clarify ambiguous tickers. Pass its ID and cohort to `get_attention_forecast`. Keep Project and Topic comparisons separate.
 - **Reports.** Follow a Topic's `report.id` or call `list_reports` directly with a known `projectSlug`, then `get_report`. Give the denominator and cite the source. Check newer evidence before describing the present. A later contradiction alone cannot establish an earlier error.
-- **World.** Use `list_forecasts` then `get_forecast`. Give the probability and one cited reason it changed. Use actual revisions, never scheduled checks. Distinguish event date, resolution deadline and outcome.
 - **Performance.** Use `get_attention_record` with cohort and target, for example `{"cohort":"topics","target":"sustain"}`. Compare against the baseline over the same period and sample. Distinguish top-ten hit rate per window from probability error per case. Neither measures financial return.
 
 ## Answer
