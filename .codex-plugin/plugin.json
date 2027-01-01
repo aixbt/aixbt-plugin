@@ -1,7 +1,7 @@
 {
   "name": "aixbt",
-  "version": "0.6.0",
-  "description": "Forecast crypto attention. Check who’s talking and what changed.",
+  "version": "0.7.0",
+  "description": "Crypto attention forecasts, project news and research.",
   "author": {
     "name": "AIXBT",
     "email": "support@aixbt.tech",
@@ -17,9 +17,9 @@
     "category": "Finance",
     "capabilities": ["Read"],
     "websiteURL": "https://aixbt.tech",
-    "supportURL": "https://docs.aixbt.tech/",
-    "privacyPolicyURL": "https://docs.aixbt.tech/legal/privacy-policy",
-    "termsOfServiceURL": "https://docs.aixbt.tech/legal/terms-and-conditions",
+    "supportURL": "https://aixbt.tech/connect",
+    "privacyPolicyURL": "https://aixbt.tech/legal/privacy-policy",
+    "termsOfServiceURL": "https://aixbt.tech/legal/terms-and-conditions",
     "defaultPrompt": [
       "Which crypto stories could last?",
       "What could take off next?",

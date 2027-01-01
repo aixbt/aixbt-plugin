@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "aixbt",
   "displayName": "AIXBT",
-  "version": "0.6.0",
-  "description": "Forecast crypto attention. Check who’s talking and what changed.",
+  "version": "0.7.0",
+  "description": "Crypto attention forecasts, project news and research.",
   "author": {
     "name": "AIXBT",
     "email": "support@aixbt.tech",
@@ -12,7 +12,7 @@
   "homepage": "https://aixbt.tech/connect",
   "repository": "https://github.com/aixbt/aixbt-plugin",
   "license": "UNLICENSED",
-  "privacyPolicyUrl": "https://docs.aixbt.tech/legal/privacy-policy",
+  "privacyPolicyUrl": "https://aixbt.tech/legal/privacy-policy",
   "keywords": ["crypto", "attention", "forecasts", "research"],
   "mcpServers": "./.mcp.json"
 }
