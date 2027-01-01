@@ -88,6 +88,6 @@ The connector provides read-only research on crypto attention and developments. 
 
 ## Links
 
-- [Privacy policy](https://docs.aixbt.tech/legal/privacy-policy)
-- [Terms and conditions](https://docs.aixbt.tech/legal/terms-and-conditions)
+- [Privacy policy](https://aixbt.tech/legal/privacy-policy)
+- [Terms and conditions](https://aixbt.tech/legal/terms-and-conditions)
 - [Support](mailto:support@aixbt.tech)
