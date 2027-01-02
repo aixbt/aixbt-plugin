@@ -4,7 +4,7 @@ Which crypto stories could last? What could take off next?
 
 Sustain estimates whether attention will stay above normal in both halves of a six-hour window. Experimental Breakout estimates the chance of a wider surge across accounts. Both measure discussion. Neither predicts price.
 
-- Who’s talking about Bitcoin ETF outflows?
+- How did the Bitcoin ETF outflow story unfold?
 - How often do the leading stories hold attention?
 - What’s driving the crypto market today?
 
@@ -13,7 +13,7 @@ and [research skill](skills/research-crypto-market/SKILL.md).
 
 ## Live intel
 
-Check what happened, when AIXBT first detected it and whether a later mention adds new information. Find reports by project and follow the sources behind each finding.
+Check what happened, when AIXBT first detected it and whether a later mention adds new information. Follow each update on a topic’s timeline and see when different clusters joined the discussion.
 
 ## Install
 
@@ -27,9 +27,9 @@ The inline chart compares the same stories across Sustain, Breakout and Clusters
 
 | Request | Default in ChatGPT and Claude |
 | --- | --- |
-| `get_attention_brief` | A chart of three stories by default. Pass `topicIds` and `view: clusters` to open their community breakdown. |
-| `list_reports` and `get_report` | Dated previews or a report with its sources. |
-| `list_topics` and `get_topic` | Stories, leading communities and linked report titles. |
+| `get_attention_brief` | A chart of three stories by default. Pass `topicIds` and `view: clusters` to open their cluster breakdown. |
+| `list_topics` and `get_topic` | Current stories and leading clusters. |
+| `get_topic_evolution` | Dated developments, daily attention and the first observed post from each cluster in the window. |
 
 Use `view: research` for exact times, measurements and structured evidence. API keys and other authenticated clients use this view by default.
 

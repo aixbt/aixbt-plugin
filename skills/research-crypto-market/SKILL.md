@@ -1,6 +1,6 @@
 ---
 name: research-crypto-market
-description: Use AIXBT for crypto attention, communities, project and token research, live intel, reports and forecast accuracy.
+description: Use AIXBT for crypto attention, topic timelines, clusters, project and token research, live news and forecast accuracy.
 ---
 
 # Research with AIXBT
@@ -12,10 +12,11 @@ If signed out, ask the user to sign in to AIXBT in one sentence. Leave out setup
 ## Choose the evidence
 
 - **Will people still be talking?** Use `get_attention_brief`. Sustain requires above-usual discussion in both three-hour halves of one fixed window. Experimental Breakout adds a sustained surge across accounts. For both leaders use one call with `{"ranking":"leaders"}`. Every Breakout meets Sustain for that subject and window. Never multiply the probabilities, extend the window from now or derive either probability from Trend. Keep missing estimates distinct from zero. Neither forecast predicts price.
-- **Who’s talking?** Resolve stories with `list_topics`. Pass their IDs together to `get_attention_brief` as `topicIds` with `view: clusters`. The 48-hour shares split each author's weight across overlapping communities. A snapshot cannot show who is new. For changes compare dated Project observations with `get_project_series`.
-- **What changed?** Search `list_intel` independently of popularity, with a time bound (default 24 hours) and `activity: none`. Honor market cap and chain filters. Read material items with `get_intel`. Separate event time, detection and repetition. Link supporting and conflicting sources. Check gaps against primary sources.
+- **How did a story unfold?** Find the topic ID with `list_topics`, then call `get_topic_evolution`. Trace dated developments, changes in attention and when each cluster first appeared in the window. One observation cannot establish a change. Use `view: research` for hourly participation.
+- **Who’s talking now?** Pass topic IDs together to `get_attention_brief` with `view: clusters`. The 48-hour shares split each author’s weight across overlapping clusters. For a Project’s history use `get_project_series` with clusters.
+- **Latest news.** Search `list_intel` independently of popularity, with a time bound (default 24 hours) and `activity: none`. Honor market cap and chain filters. Read material items with `get_intel`. Separate event time, detection and repetition. Link supporting and conflicting sources. Check gaps against primary sources.
 - **Named asset.** Resolve the exact crypto Project and clarify ambiguous tickers. Pass its ID and cohort to `get_attention_forecast`. Keep Project and Topic comparisons separate.
-- **Reports.** Follow a Topic's `report.id` or call `list_reports` directly with a known `projectSlug`, then `get_report`. Give the denominator and cite the source. Check newer evidence before describing the present. A later contradiction alone cannot establish an earlier error.
+- **Archives.** For a past report use its ID or `list_reports` with a known `projectSlug`, then `get_report`. Cite the evidence and check newer developments before describing the present. A later contradiction alone cannot establish an earlier error.
 - **Performance.** Use `get_attention_record` with cohort and target, for example `{"cohort":"topics","target":"sustain"}`. Compare against the baseline over the same period and sample. Distinguish top-ten hit rate per window from probability error per case. Neither measures financial return.
 
 ## Answer
