@@ -1,6 +1,6 @@
 {
   "name": "aixbt",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "Crypto attention forecasts, project news and research.",
   "author": {
     "name": "AIXBT",
@@ -12,7 +12,7 @@
   "interface": {
     "displayName": "AIXBT",
     "shortDescription": "Crypto attention forecasts",
-    "longDescription": "See which crypto stories could last or break out, who’s talking about them and what changed.",
+    "longDescription": "Follow crypto stories from the first update, see which clusters joined and check how long attention could last.",
     "developerName": "AIXBT",
     "category": "Finance",
     "capabilities": ["Read"],
